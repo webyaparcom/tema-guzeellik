@@ -1504,7 +1504,8 @@
         "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
         "logoH": "44px",
         "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "color": "var(--mx-site-text, #111318)"
+        "color": "var(--mx-site-text, #111318)",
+        "logoimg": ""
       },
       "data": [],
       "veri": {
@@ -1760,8 +1761,8 @@
       "name": "Değer Gradyan Sınır — dönen ışıklı kenarlı koyu kartlar",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-text, #111318)",
-        "accent": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 55%, var(--mx-site-bg, #ffffff))",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
+        "accent": "var(--mx-site-primary, #2563eb)",
         "titlecolor": "var(--mx-site-text, #1b1b1b)",
         "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
         "cardbg": "var(--mx-site-surface, #ffffff)",
@@ -2022,7 +2023,7 @@
       "name": "Ekip Lider Vitrini — öne çıkan lider + kompakt ekip",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "accentText": "var(--mx-site-primary-contrast, #ffffff)",
         "linecolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
@@ -2466,7 +2467,7 @@
       "name": "SSS Dizin — numaralı soru dizini ve çapalı cevaplar",
       "desing": {
         "max": "900px",
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "accentText": "var(--mx-site-primary-contrast, #ffffff)",
         "linecolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
@@ -2906,7 +2907,7 @@
       "local": "body",
       "desing": {
         "img": "guzellik-galeri-2.webp",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "stil": "cerceve-ofset",
         "name": {
           "tr": "Ten Güzellik",
@@ -3095,6 +3096,17 @@
           "tr": "İletişim bilgisi henüz eklenmedi.",
           "en": "Contact details have not been added yet.",
           "ar": "لم تتم إضافة بيانات الاتصال بعد."
+        },
+        "stil": "ikon-serit",
+        "callText": {
+          "tr": "Pzt–Cmt 10:00 – 19:00",
+          "en": "Mon–Sat 10:00 – 19:00",
+          "ar": "الاثنين–السبت 10:00 – 19:00"
+        },
+        "waMessage": {
+          "tr": "Merhaba, Ten Güzellik ile iletişime geçmek istiyorum.",
+          "en": "Hello, I would like to get in touch with Ten Güzellik.",
+          "ar": "مرحبًا، أودّ التواصل مع Ten Güzellik."
         }
       },
       "data": [],
@@ -3125,7 +3137,11 @@
       "desing": {
         "max": "1200px",
         "bgcolor": "var(--mx-site-surface, #f6f7f9)",
-        "text": "var(--mx-site-text, #111318)",
+        "text": {
+          "tr": "Randevu için formu doldurun; iki iş günü içinde dönüş yaparız. Bu demo sitede veri saklanmaz.",
+          "en": "Fill in the form to book; we reply within two business days. No data is stored on this demo site.",
+          "ar": "املئي النموذج لحجز موعد؛ نردّ خلال يومي عمل. لا تُحفظ أي بيانات في هذا الموقع التجريبي."
+        },
         "btn1Url": "teklif-al",
         "btn2Url": "hizmetler",
         "number": "903420240101",
